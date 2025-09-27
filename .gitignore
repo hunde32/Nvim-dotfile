@@ -1,0 +1,9 @@
+tt.*
+.tests
+doc/tags
+debug
+*.tmp
+.repro
+foo.*
+*.log
+data
